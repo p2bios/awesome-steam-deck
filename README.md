@@ -147,6 +147,7 @@ Choose what you find more suitable for you:
 - [xemu](https://github.com/xemu-project/xemu) - Xbox Emulator.
 - [MAME](https://github.com/mamedev/mame) - Arcade machine emulator.
 - [Flycast](https://github.com/flyinghead/flycast) - Sega Dreamcast/Naomi emulator.
+- [P2BIOS Browser Tools](https://p2bios.com/tools/bios-inspector)** – Free browser PS2 BIOS checksum verifier (SHA-256/CRC32/MD5) & PCSX2 Log Debugger for EmuDeck/PCSX2 setup.
 
 ## Launcher
 - [Lutris](https://lutris.net/) - Open gaming platform.
